@@ -94,30 +94,83 @@ export const DENTAL = [
 
 export const TEST_GROUPS = [
   {
-    title: "Blood",
+    title: "Blood Tests",
     items: [
-      "Complete blood count (CBC)",
-      "Blood sugar, fasting and post-meal",
+      "CBC (Complete Blood Count)",
+      "ESR",
+      "Blood Grouping",
+      "Scrub Typhus",
+      "MP (Malaria Parasite)",
+      "Widal Test",
+      "Dengue Test",
+    ],
+  },
+  {
+    title: "Liver Function Tests",
+    items: [
+      "LFT (Liver Function Test)",
+      "Bilirubin (Total & Direct)",
+      "SGOT (AST)",
+      "SGPT (ALT)",
+      "ALP",
+      "GGT",
+      "Albumin",
+      "Total Protein",
+    ],
+  },
+  {
+    title: "Infectious Diseases",
+    items: ["HIV", "HCV", "HBsAg"],
+  },
+  {
+    title: "Kidney Function Tests",
+    items: [
+      "RFT (Renal Function Test)",
+      "Urea",
+      "Creatinine",
+      "Uric Acid",
+      "Urea + Creatinine",
+    ],
+  },
+  {
+    title: "Diabetes Tests",
+    items: [
+      "FBS (Fasting Blood Sugar)",
+      "PPBS (Post Prandial Blood Sugar)",
       "HbA1c",
-      "Lipid profile",
-      "Liver function test (LFT)",
-      "Kidney function test (KFT)",
-      "Thyroid profile (TSH)",
-      "Vitamin D and B12",
     ],
   },
   {
-    title: "Fever and infection",
-    items: [
-      "Malaria antigen",
-      "Dengue NS1 and antibody",
-      "Typhoid (Widal)",
-      "CRP",
-    ],
+    title: "Electrolytes & Minerals",
+    items: ["Electrolytes (Na+, K+, Cl-)", "Calcium", "Phosphorus", "Iron"],
   },
   {
-    title: "Urine and stool",
-    items: ["Urine routine and microscopy", "Urine culture", "Stool routine"],
+    title: "Cardiac & Inflammation Markers",
+    items: ["CRP", "ASO Titre", "Rheumatoid Factor (RF)", "Anti-CCP"],
+  },
+  {
+    title: "Thyroid Profile",
+    items: ["T3, T4, TSH", "FT3, FT4, TSH", "TSH"],
+  },
+  {
+    title: "Lipid Profile",
+    items: ["Lipid Profile", "Cholesterol", "Triglycerides", "HDL Cholesterol"],
+  },
+  {
+    title: "Vitamins",
+    items: ["Vitamin D", "Vitamin B12"],
+  },
+  {
+    title: "Urine Tests",
+    items: ["Urine Routine Examination", "Urine ACR", "Urine Microalbumin"],
+  },
+  {
+    title: "Immunology & Special Tests",
+    items: ["HLA-B27", "IgE", "Amylase", "Lipase", "Beta HCG"],
+  },
+  {
+    title: "Coagulation Profile",
+    items: ["PT (INR)", "APTT", "BT/CT"],
   },
 ] as const;
 
@@ -181,28 +234,34 @@ export type Testimonial = {
 /** Replace the sample entries with real reviews (with the patient’s permission) and remove `sample: true`. */
 export const TESTIMONIALS: Testimonial[] = [
   {
-    name: "Priya S.",
-    service: "Dental treatment",
-    sample: true,
-    text: "I came in with tooth pain and the root canal was explained clearly before it started. The staff were patient, and I could pick up my medicines downstairs afterwards.",
+    name: "Ashok Kumar Dwibedi",
+    service: "General Consultation",
+    sample: false,
+    text: "I had a wonderful experience at Vedanta Multi-Speciality Clinic. The doctor and staff are very polite, friendly and supportive. The clinic is clean, hygienic, and well maintained. The doctor explains everything properly and provides good care and treatment. The staff are also very helpful and cooperative. Overall, I am very satisfied with the service. Highly recommend to everyone. Thanks, Vedanta Multi-Speciality Clinic for excellent service. ❤️",
   },
   {
-    name: "Ramesh K.",
-    service: "Pathology and ECG",
-    sample: true,
-    text: "My blood sample and ECG were done in the same building as the medicine store. It saved my father a lot of walking.",
+    name: "Jyotirmaya Pattnaik",
+    service: "Orthopedic Consultation",
+    sample: false,
+    text: "I recently visited Vedanta Multi-Speciality Clinic for an orthopedic consultation, and it was a very positive experience. The doctor was patient, listened attentively to my concerns, and explained the diagnosis and treatment plan clearly. The clinic staff was polite, and the appointment was well-managed without long waiting times. Highly recommend this clinic for orthopedic care.",
   },
   {
-    name: "Anita M.",
-    service: "Dental scaling",
-    sample: true,
-    text: "Booking on WhatsApp was quick and the clinic was clean. The scaling was comfortable and they told me how to look after my gums.",
+    name: "Hemananda Choudhuri",
+    service: "General Consultation",
+    sample: false,
+    text: "Clinic is very good and staffs are cooperative. Doctor listens to your concerns patiently.",
   },
   {
-    name: "Suresh P.",
-    service: "ECG",
-    sample: true,
-    text: "The ECG was done quickly and the staff explained what the report showed. I was in and out in a short time and did not need to go elsewhere.",
+    name: "Rupashree Sahoo",
+    service: "General Consultation",
+    sample: false,
+    text: "I had a great experience at Vedanta Multispeciality Clinic. The doctors are incredibly knowledgeable and attentive. The staff was friendly and the facility was very hygienic. Highly recommended.",
+  },
+  {
+    name: "Manas Panda",
+    service: "Orthopedic Care",
+    sample: false,
+    text: "I visited this clinic for my mother’s spondylitis treatment, and our overall experience was very good. The doctor listened patiently to her problems, explained the condition clearly, and suggested a practical treatment plan. The staff was ...",
   },
 ];
 

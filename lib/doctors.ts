@@ -19,8 +19,8 @@ export const DOCTORS: Doctor[] = [
     qualification:
       "MBBS (SCB Medical College, M.S. Orthopaedic (PGIMS Rohtak), Professor (IMS & Sum Hospital)",
     experience: "10",
-    about:
-      "Two or three lines about the doctor’s training, interests and the treatments they handle.",
+    photo: "/images/doctors/dr-himansu-bhusan-behera2.jpeg",
+    about: "",
     placeholder: true,
   },
   {
@@ -28,17 +28,29 @@ export const DOCTORS: Doctor[] = [
     role: "Dental Surgeon & Cosmetologist",
     qualification:
       "BDS (KIMS, KIIT University, FMC (Institute of Laser & Aesthetic Medicine",
-    experience: "Years",
-    about:
-      "Two or three lines about the doctor’s training and the conditions they treat.",
+    experience: "6",
+    photo: "/images/doctors/dr-subhashree-priyadarshini3.jpeg",
+    about: "",
     placeholder: true,
   },
   {
-    name: "Dr. Himansu",
-    role: "Pathology lab",
-    qualification: "Degree and registration number",
-    experience: "Years",
-    about: "Two or three lines about who supervises the lab and reports.",
+    name: "Dr. S. Rakesh Kumar",
+    role: "Associate Professor  |  Gastroenterology & Hepatology",
+    qualification:
+      "DM Gastroenterology — SGPGIMS MD Medicine — VSS MCH, Burla MBBS — SCB MCH, Cuttack",
+    experience: "8",
+    photo: "/images/doctors/dr-rakesh-kumar.png",
+    about: "",
+    placeholder: true,
+  },
+  {
+    name: "Dr. Sadbhabana Rout",
+    role: "Assistant Professor |  General Medicine",
+    qualification:
+      "IMS and SUM Hospital Ex Diabetes consultant Bagchi Shankara Cancer Hospital, Mbbs (Hons) MD Medicine",
+    experience: "5",
+    photo: "/images/doctors/dr-sadbhabana-rout.jpeg",
+    about: "",
     placeholder: true,
   },
 ];

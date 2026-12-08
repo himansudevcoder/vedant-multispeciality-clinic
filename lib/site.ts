@@ -7,7 +7,7 @@ export const SITE = {
   clinicWhatsapp: "918458032557",
   storePhone: "+918114306672",
   storePhoneDisplay: "+91 81143 06672",
-  logo: "/images/logo.svg",
+  logo: "/images/logos/logo.png",
   logoWidth: 40,
   logoHeight: 40,
   street: "Padhan Sahi",
