@@ -2,62 +2,60 @@ import { SHOW_SAMPLES } from "./samples";
 
 export const SERVICES = [
   {
-    id: "pathology",
-    title: "PathoLab",
-    short: "Routine diagnostic tests and Home sample collection available",
-    text: "Blood tests, urine tests and other routine laboratory investigations. Convenient sample collection is available at the clinic. Bring your doctor's prescription or consult our medical team for guidance on required tests.",
-    href: "/tests",
+    id: "dental",
+    title: "Dental care",
+    short: "From scaling to dentures",
+    text: "Routine and restorative dental care, from scaling and fillings to RCT, crowns, braces and dentures.",
+    href: "/services#dental",
   },
   {
     id: "x-ray",
     title: "X-ray",
-    short: "On-site digital imaging services",
-    text: "X-ray imaging for bones, joints and chest conditions to help doctors assess injuries, fractures and other medical concerns without visiting a separate diagnostic centre.",
+    short: "Imaging on site",
+    text: "Chest, bone, joint and dental X-rays without travelling to a separate centre.",
     href: "/diagnostics",
   },
   {
     id: "ecg",
     title: "ECG",
-    short: "Quick and painless heart monitoring",
-    text: "Electrocardiogram (ECG) records the electrical activity of your heart. It helps doctors assess heart rhythm, palpitations, chest discomfort and other cardiac concerns.",
+    short: "Heart rhythm recording",
+    text: "A quick, painless recording of your heart’s electrical activity, useful for chest discomfort, palpitations and pre-operative checks.",
     href: "/diagnostics",
   },
   {
-    id: "dental",
-    title: "Dental Care",
-    short: "Complete dental care for healthy smiles",
-    text: "Dental fillings, teeth scaling, removable and complete dentures, root canal treatment (RCT), dental crowns and bridges, orthodontic treatment and tooth extraction. We provide preventive, restorative and routine dental care to help maintain healthy teeth and gums.",
-    href: "/services#dental",
+    id: "pathology",
+    title: "Patholab",
+    short: "Testing and home sample collection",
+    text: "Blood, urine and other routine tests, with sample collection at the clinic or at home. Call to book a home visit.",
+    href: "/tests",
   },
-
   {
     id: "orthopedics",
     title: "Orthopedics",
-    short: "Complete bone, joint and fracture care",
-    text: "Bone & Joint Pain Treatment, Fracture Management, Back & Neck Pain, Arthritis Treatment, Sports Injury Care, Shoulder & Elbow Disorders, Foot & Ankle Disorders, Paediatric Orthopaedics, Geriatric Orthopaedics, Post-operative Follow-up, Minor OPD Procedures.",
+    short: "Bones, joints and muscles",
+    text: "Assessment and care for bone, joint and muscle pain, injuries and mobility problems.",
     href: "/services#orthopedics",
   },
-
   {
     id: "general-medicine",
-    title: "General Medicine",
-    short: "Diagnosis and treatment of common health conditions",
-    text: "Consultation and management for fever, diabetes, high blood pressure (hypertension), thyroid disorders, cholesterol-related conditions, metabolic disorders and urinary tract infections (UTIs).",
+    title: "General medicine",
+    short: "Everyday health concerns",
+    text: "Consultation for fever, infections, blood pressure, diabetes and other everyday health problems.",
     href: "/services#general-medicine",
-  },
-  {
-    id: "gastroenterology",
-    title: "Gastroenterology",
-    short: "Care for digestive and liver-related conditions",
-    text: "Consultation and management for acidity (acid reflux), peptic ulcer disease and fatty liver disease. Get medical guidance for digestive discomfort and liver-related health concerns.",
-    href: "/services#gastroenterology",
   },
   {
     id: "physiotherapy",
     title: "Physiotherapy",
-    short: "Movement, mobility and rehabilitation care",
-    text: "Physiotherapy services to support recovery from injuries, improve mobility, reduce pain and restore physical function through guided rehabilitation and therapeutic exercises.",
+    short: "Movement and recovery",
+    text: "Exercise-based treatment to relieve pain, restore movement and recover after injury or surgery.",
     href: "/services#physiotherapy",
+  },
+  {
+    id: "gastroenterology",
+    title: "Gastroenterology",
+    short: "Stomach, gut and liver",
+    text: "Care for stomach, gut and liver problems such as acidity, indigestion and abdominal pain.",
+    href: "/services#gastroenterology",
   },
 ] as const;
 
@@ -195,10 +193,12 @@ export const FAQS = [
     q: "Where are the clinic and the medicine store?",
     a: "Both are in the same building in Padhan Sahi, PIN 752050. The medicine store is on the ground floor and the multispeciality clinic is on the first floor.",
   },
+
   {
     q: "Which services does the clinic offer?",
-    a: "Pathology testing with sample collection, X-ray, ECG and dental treatment including RCT, crown and bridge, scaling, filling, orthodontic treatment and dentures.",
+    a: "The clinic offers General Medicine and consultation, Dental Care (RCT, crowns, bridges, scaling, fillings, orthodontic treatment and dentures), Pathology testing with home sample collection, X-ray, ECG, Orthopedics, Physiotherapy, and Gastroenterology services for stomach, gut and liver-related conditions.",
   },
+
   {
     q: "How do I book an appointment?",
     a: "Open the booking page, choose a service, date and preferred time, and send your request. We confirm a time by WhatsApp or phone. You can also call +91 84580 32557.",

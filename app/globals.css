@@ -429,12 +429,13 @@ svg {
   max-width: 72ch;
 }
 .faq summary {
-  font-weight: 700;
+  font-weight: 500;
   cursor: pointer;
   color: var(--ink);
 }
 .faq p {
   margin: 0.6rem 0 0;
+  font-weight: 200;
 }
 .form {
   display: grid;
@@ -584,9 +585,14 @@ svg {
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 0.3rem 0.85rem;
-  font-weight: 600;
+  font-weight: 400;
   color: var(--ink);
 }
+
+.home-description {
+  font-weight: 200;
+}
+
 .ico-badge {
   display: grid;
   place-items: center;
@@ -620,6 +626,9 @@ svg {
   display: block;
   margin-bottom: 0.4rem;
 }
+.service-text {
+  font-weight: 200;
+}
 .doc {
   border: 1px solid var(--line);
   border-radius: 18px;
@@ -642,6 +651,11 @@ svg {
   font-weight: 700;
   margin: 0 0 0.4rem;
 }
+
+.doctors-description {
+  font-weight: 400;
+}
+
 .badge-sample {
   background: #fff8dc;
   color: #6b5500;
@@ -1448,4 +1462,55 @@ address {
   .doc-body {
     padding: 16px;
   }
+}
+
+/* Responsive hero image */
+.hero-grid > * {
+  min-width: 0;
+}
+
+.hero-img {
+  position: relative;
+  isolation: isolate;
+  margin: 0;
+}
+
+.hero-img__photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 28px;
+  background: #e8ebfb;
+  box-shadow: 0 18px 40px rgba(18, 26, 74, 0.22);
+}
+
+/* Gold offset frame behind the photo */
+.hero-img::before {
+  content: "";
+  position: absolute;
+  right: -12px;
+  bottom: -12px;
+  width: 60%;
+  height: 60%;
+  border-radius: 28px;
+  background: var(--blue);
+  z-index: -1;
+}
+
+@media (max-width: 899px) {
+  .hero-img__photo {
+    aspect-ratio: 16 / 10;
+    border-radius: 20px;
+  }
+  .hero-img::before {
+    right: -8px;
+    bottom: -8px;
+    border-radius: 20px;
+  }
+}
+
+html[data-contrast="high"] .hero-img__photo {
+  border: 3px solid #000;
 }

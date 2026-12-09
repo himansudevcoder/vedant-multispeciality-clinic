@@ -1,7 +1,7 @@
 import PageHero from "@/components/PageHero";
 import DoctorsSection from "@/components/DoctorsSection";
 import Icon, { type IconName } from "@/components/Icon";
-import HeroArt from "@/components/HeroArt";
+import HeroArt from "@/components/HeroImage";
 import AtAGlance from "@/components/AtAGlance";
 import JsonLd from "@/components/JsonLd";
 import { pageNode } from "@/lib/schema";
@@ -41,7 +41,7 @@ export default function About() {
   return (
     <>
       <PageHero
-        title="About Vedant"
+        title="About Vedant Multispeciality Clinic"
         intro="A neighbourhood clinic, lab and pharmacy in one place."
       />
       <section className="section wrap find">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Signboard from "@/components/Signboard";
-import HeroArt from "@/components/HeroArt";
+import HeroImage from "@/components/HeroImage";
 import Icon, { type IconName } from "@/components/Icon";
 import FaqList from "@/components/FaqList";
 import DoctorsSection from "@/components/DoctorsSection";
@@ -19,7 +19,11 @@ import {
   Stethoscope,
   Pill,
   Accessibility,
+  HeartPulse,
+  Utensils,
 } from "lucide-react";
+
+import { SERVICE_ICONS } from "@/lib/service-icons";
 
 export const metadata: Metadata = {
   title: {
@@ -48,7 +52,7 @@ export default function Home() {
           <div>
             <h1>Your health our priority.</h1>
             <h2>Trusted care for better Health.</h2>
-            <p>
+            <p className="home-description">
               Dental care, X-ray, ECG and Patholab (Home sample collection),
               Orthopedics, General Medicine, Physiotherapy, Gastroenterology on
               the first floor. Medicine Store on the ground floor. Padhan Sahi,{" "}
@@ -64,29 +68,41 @@ export default function Home() {
             </div>
             <ul className="trust">
               <li>
-                <Icon name="tooth" size={18} />
+                <Smile size={18} aria-hidden="true" />
                 Dental
               </li>
               <li>
-                <Icon name="xray" size={18} />
+                <ScanLine size={18} aria-hidden="true" />
                 X-ray
               </li>
               <li>
-                <Icon name="ecg" size={18} />
+                <Bone size={18} aria-hidden="true" />
+                Orthopedics
+              </li>
+              <li>
+                <Accessibility size={18} aria-hidden="true" />
+                Physiotherapy
+              </li>
+              <li>
+                <Utensils size={18} aria-hidden="true" />
+                Gastroenterology
+              </li>
+              <li>
+                <HeartPulse size={18} aria-hidden="true" />
                 ECG
               </li>
               <li>
-                <Icon name="flask" size={18} />
+                <FlaskConical size={18} aria-hidden="true" />
                 Lab tests
               </li>
               <li>
-                <Icon name="pill" size={18} />
+                <Pill size={18} aria-hidden="true" />
                 Pharmacy
               </li>
             </ul>
           </div>
           <div className="art">
-            <HeroArt />
+            <HeroImage />
           </div>
         </div>
       </section>
@@ -108,7 +124,7 @@ export default function Home() {
                 </h3>
 
                 <small>{s.short}</small>
-                <p>{s.text}</p>
+                <p className="service-text">{s.text}</p>
               </div>
             );
           })}

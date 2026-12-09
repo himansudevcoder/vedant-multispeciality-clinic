@@ -23,8 +23,8 @@ export default function DoctorCard({ d }: { d: Doctor }) {
 
         <p className="doc-role">{d.role}</p>
 
-        <p>
-          <b>{d.qualification}</b>
+        <p className="doctors-description">
+          {d.qualification}
           {d.experience ? `, ${d.experience} years of experience` : ""}
         </p>
 

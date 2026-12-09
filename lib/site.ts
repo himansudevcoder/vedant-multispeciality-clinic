@@ -25,7 +25,7 @@ export const NAV = [
   { href: "/testimonials", label: "Testimonials" },
   { href: "/awards", label: "Awards and certifications" },
   { href: "/consultation", label: "Consultation" },
-  { href: "/blog", label: "Blog" },
+  // { href: "/blog", label: "Blog" },
   { href: "/tests", label: "Tests" },
   { href: "/diagnostics", label: "Diagnostics" },
   { href: "/faq", label: "FAQ" },
