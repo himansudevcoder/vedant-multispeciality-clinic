@@ -23,7 +23,7 @@ export const NAV = [
   { href: "/services", label: "Services" },
   { href: "/contact", label: "Contact Us" },
   { href: "/testimonials", label: "Testimonials" },
-  { href: "/awards", label: "Awards and certifications" },
+  // { href: "/awards", label: "Awards and certifications" },
   { href: "/consultation", label: "Consultation" },
   // { href: "/blog", label: "Blog" },
   { href: "/tests", label: "Tests" },
