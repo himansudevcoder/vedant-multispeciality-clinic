@@ -21,7 +21,6 @@ export const DOCTORS: Doctor[] = [
     experience: "10",
     photo: "/images/doctors/dr-himansu-bhusan-behera2.jpeg",
     about: "",
-    placeholder: true,
   },
   {
     name: "Dr. Subhashree Priyadarsini",
@@ -31,7 +30,6 @@ export const DOCTORS: Doctor[] = [
     experience: "6",
     photo: "/images/doctors/dr-subhashree-priyadarshini3.jpeg",
     about: "",
-    placeholder: true,
   },
   {
     name: "Dr. S. Rakesh Kumar",
@@ -41,7 +39,6 @@ export const DOCTORS: Doctor[] = [
     experience: "8",
     photo: "/images/doctors/dr-rakesh-kumar.png",
     about: "",
-    placeholder: true,
   },
   {
     name: "Dr. Sadbhabana Rout",
@@ -51,7 +48,6 @@ export const DOCTORS: Doctor[] = [
     experience: "5",
     photo: "/images/doctors/dr-sadbhabana-rout.jpeg",
     about: "",
-    placeholder: true,
   },
 ];
 
