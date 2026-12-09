@@ -12,7 +12,7 @@ export default function Terms() {
         <p>By using this website you agree to these terms. If you do not agree, please do not use the site.</p>
 
         <h2>Information only, not medical advice</h2>
-        <p>Content on this website, including blog posts and test lists, is general information. It does not replace advice from a qualified doctor. Do not delay or ignore medical care because of something you read here.</p>
+        <p>Content on this website, including test lists, is general information. It does not replace advice from a qualified doctor. Do not delay or ignore medical care because of something you read here.</p>
         <p><b>In an emergency, call 112 or go to the nearest hospital.</b> Do not use this website or WhatsApp for emergencies.</p>
 
         <h2>Appointments</h2>

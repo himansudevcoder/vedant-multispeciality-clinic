@@ -38,5 +38,10 @@ ${FAQS.map((f) => `- ${f.q} ${f.a}`).join("\n")}
 - Hours, prices and test availability can change. Tell users to call ${SITE.clinicPhoneDisplay} to confirm.
 - Content is general information, not medical advice. In an emergency, call 112.
 `;
-  return new Response(body, { headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" } });
+  return new Response(body, {
+    headers: {
+      "Content-Type": "text/plain; charset=utf-8",
+      "Cache-Control": "public, max-age=3600",
+    },
+  });
 }
