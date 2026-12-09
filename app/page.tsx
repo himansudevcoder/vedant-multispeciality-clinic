@@ -131,10 +131,10 @@ export default function Home() {
         </div>
       </section>
 
-      <DoctorsSection />
-      <Gallery />
+      {/* <DoctorsSection /> */}
+      {/* <Gallery /> */}
 
-      <TestimonialsStrip />
+      {/* <TestimonialsStrip /> */}
 
       <section className="band">
         <div className="wrap find">
