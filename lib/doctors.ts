@@ -14,10 +14,19 @@ export type Doctor = {
 
 export const DOCTORS: Doctor[] = [
   {
+    name: "Dr. Ishwar Chandra Behera",
+    role: "Neurocritical Care Specialist",
+    qualification:
+      "MBBS  VSS MEDICAL COLLEGE BURLA MD SCB MEDICAL COLLEGE, CUTTACK FELLOWSHIP CMC VELLORE  TN(NEURO CRITICAL CARE MEDICINE) FELLOWSHIP DIABETES, CMC VELLORE",
+    experience: "15",
+    photo: "/images/doctors/dr-ishwar-chandra-behera.jpeg",
+    about: "",
+  },
+  {
     name: "Dr. Himansu Bhusan Behera",
     role: "Consultant Orthopaedic",
     qualification:
-      "MBBS (SCB Medical College, M.S. Orthopaedic (PGIMS Rohtak), Professor (IMS & Sum Hospital)",
+      "M.S. Orthopaedic (PGIMS Rohtak), MBBS (SCB Medical College, Professor (IMS & Sum Hospital)",
     experience: "10",
     photo: "/images/doctors/dr-himansu-bhusan-behera2.jpeg",
     about: "",
@@ -47,15 +56,6 @@ export const DOCTORS: Doctor[] = [
       "IMS and SUM Hospital Ex Diabetes consultant Bagchi Shankara Cancer Hospital, Mbbs (Hons) MD Medicine",
     experience: "5",
     photo: "/images/doctors/dr-sadbhabana-rout.jpeg",
-    about: "",
-  },
-  {
-    name: "Dr. Ishwar Chandra Behera",
-    role: "Neurocritical Care Specialist",
-    qualification:
-      "MBBS  VSS MEDICAL COLLEGE BURLA MD SCB MEDICAL COLLEGE, CUTTACK FELLOWSHIP CMC VELLORE  TN(NEURO CRITICAL CARE MEDICINE) FELLOWSHIP DIABETES, CMC VELLORE",
-    experience: "15",
-    photo: "/images/doctors/dr-ishwar-chandra-behera.jpeg",
     about: "",
   },
 ];
