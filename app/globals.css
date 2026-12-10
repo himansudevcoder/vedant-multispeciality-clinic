@@ -1514,3 +1514,37 @@ address {
 html[data-contrast="high"] .hero-img__photo {
   border: 3px solid #000;
 }
+
+/* Contact page */
+.where p {
+  max-width: none;
+}
+.phone-link {
+  display: inline-block;
+  padding: 0.25rem 0;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: clamp(1.3rem, 4vw, 1.75rem);
+  font-weight: 800;
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.phone-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.phone-link.email {
+  font-size: clamp(1.05rem, 3.2vw, 1.35rem);
+}
+.where.mail {
+  background: #fff8dc;
+  border: 2px solid var(--gold);
+}
+html[data-contrast="high"] .phone-link {
+  color: #000;
+  text-decoration: underline;
+}
+html[data-contrast="high"] .where.mail {
+  background: #fff;
+  border-color: #000;
+}

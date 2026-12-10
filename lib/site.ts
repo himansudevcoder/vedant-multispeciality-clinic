@@ -12,6 +12,7 @@ export const SITE = {
   logoHeight: 40,
   street: "Padhan Sahi",
   postalCode: "752050",
+  email: "vedantmulticlinic@gmail.com",
   region: "Odisha",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Vedant+Multispeciality+Clinic+Padhan+Sahi+752050",

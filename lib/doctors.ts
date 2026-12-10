@@ -49,6 +49,15 @@ export const DOCTORS: Doctor[] = [
     photo: "/images/doctors/dr-sadbhabana-rout.jpeg",
     about: "",
   },
+  {
+    name: "Dr. Ishwar Chandra Behera",
+    role: "Neurocritical Care Specialist",
+    qualification:
+      "MBBS  VSS MEDICAL COLLEGE BURLA MD SCB MEDICAL COLLEGE, CUTTACK FELLOWSHIP CMC VELLORE  TN(NEURO CRITICAL CARE MEDICINE) FELLOWSHIP DIABETES, CMC VELLORE",
+    experience: "15",
+    photo: "/images/doctors/dr-ishwar-chandra-behera.jpeg",
+    about: "",
+  },
 ];
 
 export const visibleDoctors: Doctor[] = DOCTORS.filter(

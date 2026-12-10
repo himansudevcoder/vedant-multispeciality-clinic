@@ -14,6 +14,9 @@ export default function Footer() {
           <p>
             <a href={`tel:${SITE.clinicPhone}`}>{SITE.clinicPhoneDisplay}</a>
           </p>
+          <p>
+            <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+          </p>
           <h2>{SITE.storeName}</h2>
           <p>Ground floor, same building</p>
           <p>
