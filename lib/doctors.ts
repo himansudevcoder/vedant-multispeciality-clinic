@@ -19,7 +19,7 @@ export const DOCTORS: Doctor[] = [
     qualification:
       "MBBS  VSS MEDICAL COLLEGE BURLA MD SCB MEDICAL COLLEGE, CUTTACK FELLOWSHIP CMC VELLORE  TN(NEURO CRITICAL CARE MEDICINE) FELLOWSHIP DIABETES, CMC VELLORE",
     experience: "15",
-    photo: "/images/doctors/dr-ishwar-chandra-behera.jpeg",
+    photo: "/images/doctors/dr-ishwar-chandra-behera2.png",
     about: "",
   },
   {
