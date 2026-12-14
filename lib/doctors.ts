@@ -17,7 +17,7 @@ export const DOCTORS: Doctor[] = [
     name: "Dr. Ishwar Chandra Behera",
     role: "Neurocritical Care Specialist",
     qualification:
-      "MBBS  VSS MEDICAL COLLEGE BURLA MD SCB MEDICAL COLLEGE, CUTTACK FELLOWSHIP CMC VELLORE  TN(NEURO CRITICAL CARE MEDICINE) FELLOWSHIP DIABETES, CMC VELLORE",
+      "CUTTACK FELLOWSHIP CMC VELLORE  TN(NEURO CRITICAL CARE MEDICINE) FELLOWSHIP DIABETES, CMC VELLORE, MBBS  VSS MEDICAL COLLEGE BURLA MD SCB MEDICAL COLLEGE",
     experience: "15",
     photo: "/images/doctors/dr-ishwar-chandra-behera2.png",
     about: "",
